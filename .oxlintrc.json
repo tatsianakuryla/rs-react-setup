@@ -16,6 +16,14 @@
     "react/exhaustive-deps": "warn",
     "react/react-in-jsx-scope": "off"
   },
+  "overrides": [
+    {
+      "files": ["**/*.test.ts", "**/*.test.tsx"],
+      "rules": {
+        "max-lines-per-function": "off"
+      }
+    }
+  ],
   "ignorePatterns": [
     "dist",
     "coverage",
